@@ -26,7 +26,15 @@ prisma/*.db
 prisma/*.db-journal
 
 # claude
-.claude/
+.claude/*
+# shared skills only; anything else in .claude/ stays private
+!.claude/skills/
+.claude/skills/*
+!.claude/skills/THIRD-PARTY-LICENSE.txt
+!.claude/skills/one-mistake/
+!.claude/skills/result-and-check/
+!.claude/skills/confess-the-gaps/
+!.claude/skills/search-until-dry/
 .vercel
 .env*
 
