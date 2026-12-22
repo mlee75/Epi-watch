@@ -20,6 +20,7 @@ People may read this site as health information, so:
 - If I only ask a question, answer it without changing anything.
 - Finish the whole task before you reply. If a detail is unclear and would change the result, ask me. Otherwise choose the most sensible option, and say what you chose.
 - Stop and ask before a step that is risky or hard to undo and that I haven't approved.
+- When I correct you, or the same thing fails twice, suggest one line for this file that says what to do instead. Add it once I agree.
 
 ## Tests
 
